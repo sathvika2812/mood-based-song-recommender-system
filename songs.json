@@ -1,0 +1,22 @@
+{
+  "happy": [
+    {"title": "Happy", "artist": "Pharrell Williams"},
+    {"title": "Good Vibrations", "artist": "The Beach Boys"},
+    {"title": "Can't Stop the Feeling", "artist": "Justin Timberlake"}
+  ],
+  "sad": [
+    {"title": "Someone Like You", "artist": "Adele"},
+    {"title": "Fix You", "artist": "Coldplay"},
+    {"title": "Stay With Me", "artist": "Sam Smith"}
+  ],
+  "energetic": [
+    {"title": "Eye of the Tiger", "artist": "Survivor"},
+    {"title": "Thunderstruck", "artist": "AC/DC"},
+    {"title": "Lose Yourself", "artist": "Eminem"}
+  ],
+  "calm": [
+    {"title": "Weightless", "artist": "Marconi Union"},
+    {"title": "Clair de Lune", "artist": "Debussy"},
+    {"title": "Let It Be", "artist": "The Beatles"}
+  ]
+}
